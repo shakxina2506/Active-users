@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<p>home pagi</p>
+<br>
+{% for post in posts %}
+    <h2>{{ post.title }}</h2>
+    <p>{{ post.content }}</p>
+
+{% empty %}
+    <p>Hozircha hech qanday aktiv post yo'q.</p>
+
+{% endfor %}
+
+<a href="{% url 'post_create' %}">post qo'shish</a>
+</body>
+</html>
